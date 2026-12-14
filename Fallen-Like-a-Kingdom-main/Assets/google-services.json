@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61655100676",
+    "project_id": "fallenlikeakingdom",
+    "storage_bucket": "fallenlikeakingdom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61655100676:android:37d4727cca8316260fb451",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urpblank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmh8rmwY25LEbUcgbAlhieQVpsgUhQBsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
